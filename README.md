@@ -21,5 +21,6 @@ Certificate Program in Advanced Python: From Analytics to AI (Great Learning). C
 | [08-finsights-10k-rag](08-finsights-10k-rag/) | Finsights Grey Retrieval-Augmented Generation over five 2023 10-Ks (Chroma, Gradio) |
 | [09-avall-pipeline](09-avall-pipeline/) | AVALL — NTSB aviation accidents through a Perrow lens (modeling) |
 | [09-avall-dashboard](09-avall-dashboard/) | AVALL — Power BI dashboard (public) |
+| [10-occ-retention](10-occ-retention/) | OCC fall-to-fall retention diagnostic (public IPEDS) |
 
 Datasets are omitted from this repo.
